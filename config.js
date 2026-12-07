@@ -4,10 +4,9 @@
 // ============================================
 
 const SITE_URL        = 'https://pvjcampamento.com/';
-const INSCRIPTION_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfiJoNvwPer5zCyQQHRjPz2hSFAqCRCx5FT6Ea9flY4GWRAHQ/viewform';
 
 const WHATSAPP_NUMBER  = '584126152997'; // phone number in international format, no + or spaces
-const WHATSAPP_MESSAGE = 'Hola estoy interesado para inscripción del campamento.';
+const WHATSAPP_MESSAGE = 'Hola, tengo una consulta sobre el Plan Vacacional Juvenil.';
 const WHATSAPP_URL     = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
 
 const WHATSAPP_DONACIONES_NUMBER  = '584242851050'; // donations contact
