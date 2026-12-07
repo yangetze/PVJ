@@ -2,6 +2,10 @@
 
 Sitio web estático de marketing para el **Campamento Juvenil PVJ ("Plan Vacacional Juvenil") 2026 "In-Cómoda-Mente"**, organizado por el Ministerio Juvenil de la Iglesia Bautista Emanuel (IBE), La Castellana, Caracas, Venezuela.
 
+## Estado del sitio
+
+La edición 2026 quedó como archivo. `index.html` muestra el aviso de cierre incluso sin JavaScript, `pagos.html` conserva un contacto para consultas de pagos anteriores y `calculadora.html` redirige a ese aviso. Cuando se confirme una próxima edición, actualiza portada, navegación y sus alternativas sin JavaScript con las nuevas fechas y enlaces antes de volver a publicar inscripciones o pagos.
+
 ## Sobre el evento
 
 - **Nombre:** In-Cómoda-Mente
@@ -18,13 +22,13 @@ Sitio 100% estático — sin frameworks, sin build tools, sin dependencias.
 | Archivo | Función |
 |---|---|
 | `index.html` | Página principal |
-| `pagos.html` | Calculadora BCV + reporte de pago |
+| `pagos.html` | Aviso de cierre y contacto para consultas de pagos anteriores |
 | `donaciones.html` | Programa de becas y donaciones |
 | `mercancia.html` | Venta de camisas pro-fondo (catálogo + pedido por WhatsApp) |
 | `styles.css` | Sistema de diseño completo (variables CSS, layout, responsive) |
-| `config.js` | Constantes globales del sitio (`SITE_URL`, `INSCRIPTION_URL`, etc.) |
+| `config.js` | Constantes globales del sitio (`SITE_URL`, contactos de WhatsApp, etc.) |
 | `components.js` | Header y footer compartidos — única fuente de verdad |
-| `main.js` | Countdown, tasa BCV en vivo, calculadora €→Bs, FAQ |
+| `main.js` | FAQ y animaciones de la portada |
 | `donaciones.js` | FAQ de donaciones, animaciones de scroll |
 | `mercancia.js` | Catálogo de camisas, formulario de pedido, mensaje de WhatsApp |
 | `llms.txt` | Resumen del sitio para agentes de IA |
@@ -43,7 +47,7 @@ python3 -m http.server 8080
 
 - **Tasa BCV en tiempo real** — consulta la API de `dolarvzla.com` para mostrar el equivalente en bolívares
 - **Calculadora €→Bs** — conversión instantánea según la tasa del día
-- **Countdown** — cuenta regresiva al inicio del campamento
+- **Archivo 2026** — aviso de cierre sin fechas ni inscripciones de una próxima edición
 - **Diseño responsive** — adaptado para móvil, tablet y desktop
 - **Tema oscuro** con acentos lima y azul neón
 - **Sin JavaScript requerido para contenido estático** — el header/footer se inyecta en runtime vía `components.js`
